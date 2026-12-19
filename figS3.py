@@ -50,7 +50,7 @@ def make_figure():
         for g in GROUPS:
             runs = sorted([(q['gap'], q[key]) for q in mod['runs'] if q['obj'] == MODEL_KEY[g]])
             ax.plot([p_[0] for p_ in runs], [p_[1] for p_ in runs], MARKERS[g], ms=4.8, mfc='none', mec=COLORS[g], mew=0.9, zorder=3)
-        ax.set_xscale('log'); ax.set_xlim(0.35, 35); ax.set_xticks([1, 3, 10, 30]); ax.set_xticklabels(['1', '3', '10', '30']); ax.set_xticks([], minor=True); ax.set_xlabel('depth of the lower pole / $R$')
+        ax.set_xscale('log'); ax.set_xlim(0.35, 35); ax.set_xticks([1, 3, 10, 30]); ax.set_xticklabels(['1', '3', '10', '30']); ax.set_xticks([], minor=True); ax.set_xlabel('depth of the near pole / $R$')
     axs[0].plot([0.35, 35], [1/(2 - m0)]*2, color='k', lw=0.9, ls=(0, (4, 3)), zorder=1); axs[0].text(0.38, 1/(2 - m0) + 0.004, '$1/(2-m)$', ha='left', va='bottom', fontsize=SMALL)
     axs[0].set_ylim(0.80, 0.96); axs[0].set_yticks([0.80, 0.85, 0.90, 0.95]); axs[0].set_ylabel("$H'/2R$")
     axs[1].set_ylim(0.76, 0.86); axs[1].set_yticks([0.76, 0.80, 0.84]); axs[1].set_ylabel('$R_F/R$')
